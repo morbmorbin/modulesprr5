@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dmitry\\source\\repos\\prr5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{37FE9039-0B85-4765-ABE3-6668525B7E69}|prr5\\prr5.csproj|c:\\users\\dmitry\\source\\repos\\prr5\\prr5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37FE9039-0B85-4765-ABE3-6668525B7E69}|prr5\\prr5.csproj|solutionrelative:prr5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37FE9039-0B85-4765-ABE3-6668525B7E69}|prr5\\prr5.csproj|C:\\Users\\Dmitry\\source\\repos\\prr5\\prr5\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{37FE9039-0B85-4765-ABE3-6668525B7E69}|prr5\\prr5.csproj|solutionrelative:prr5\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37FE9039-0B85-4765-ABE3-6668525B7E69}|prr5\\prr5.csproj|C:\\Users\\Dmitry\\source\\repos\\prr5\\prr5\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37FE9039-0B85-4765-ABE3-6668525B7E69}|prr5\\prr5.csproj|solutionrelative:prr5\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D89661B-0B15-42D2-A555-3FCFADE75C19}|ClassLibrary1\\ClassLibrary1.csproj|C:\\Users\\Dmitry\\source\\repos\\prr5\\classlibrary1\\lib.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D89661B-0B15-42D2-A555-3FCFADE75C19}|ClassLibrary1\\ClassLibrary1.csproj|solutionrelative:classlibrary1\\lib.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Helper.cs",
+              "DocumentMoniker": "C:\\Users\\Dmitry\\source\\repos\\prr5\\prr5\\Helper.cs",
+              "RelativeDocumentMoniker": "prr5\\Helper.cs",
+              "ToolTip": "C:\\Users\\Dmitry\\source\\repos\\prr5\\prr5\\Helper.cs",
+              "RelativeToolTip": "prr5\\Helper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T06:14:00.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\Dmitry\\source\\repos\\prr5\\prr5\\Models\\Model1.edmx",
+              "RelativeDocumentMoniker": "prr5\\Models\\Model1.edmx",
+              "ToolTip": "C:\\Users\\Dmitry\\source\\repos\\prr5\\prr5\\Models\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "prr5\\Models\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-10-29T06:07:42.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Lib.cs",
+              "DocumentMoniker": "C:\\Users\\Dmitry\\source\\repos\\prr5\\ClassLibrary1\\Lib.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1\\Lib.cs",
+              "ToolTip": "C:\\Users\\Dmitry\\source\\repos\\prr5\\ClassLibrary1\\Lib.cs",
+              "RelativeToolTip": "ClassLibrary1\\Lib.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:52:35.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dmitry\\source\\repos\\prr5\\prr5\\Program.cs",
+              "RelativeDocumentMoniker": "prr5\\Program.cs",
+              "ToolTip": "C:\\Users\\Dmitry\\source\\repos\\prr5\\prr5\\Program.cs",
+              "RelativeToolTip": "prr5\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:51:18.201Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

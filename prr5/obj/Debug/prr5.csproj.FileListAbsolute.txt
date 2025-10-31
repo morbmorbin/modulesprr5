@@ -1,0 +1,15 @@
+C:\Users\Dmitry\source\repos\prr5\prr5\obj\Debug\prr5.csproj.AssemblyReference.cache
+C:\Users\Dmitry\source\repos\prr5\prr5\obj\Debug\prr5.csproj.CoreCompileInputs.cache
+C:\Users\Dmitry\source\repos\prr5\prr5\bin\Debug\prr5.exe.config
+C:\Users\Dmitry\source\repos\prr5\prr5\bin\Debug\prr5.exe
+C:\Users\Dmitry\source\repos\prr5\prr5\bin\Debug\prr5.pdb
+C:\Users\Dmitry\source\repos\prr5\prr5\bin\Debug\ClassLibrary1.dll
+C:\Users\Dmitry\source\repos\prr5\prr5\bin\Debug\EntityFramework.dll
+C:\Users\Dmitry\source\repos\prr5\prr5\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Dmitry\source\repos\prr5\prr5\bin\Debug\ClassLibrary1.pdb
+C:\Users\Dmitry\source\repos\prr5\prr5\bin\Debug\ClassLibrary1.dll.config
+C:\Users\Dmitry\source\repos\prr5\prr5\bin\Debug\EntityFramework.xml
+C:\Users\Dmitry\source\repos\prr5\prr5\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Dmitry\source\repos\prr5\prr5\obj\Debug\prr5.csproj.Up2Date
+C:\Users\Dmitry\source\repos\prr5\prr5\obj\Debug\prr5.exe
+C:\Users\Dmitry\source\repos\prr5\prr5\obj\Debug\prr5.pdb
